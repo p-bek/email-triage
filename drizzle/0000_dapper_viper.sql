@@ -1,0 +1,21 @@
+CREATE TABLE `emails` (
+	`id` text PRIMARY KEY NOT NULL,
+	`thread_id` text NOT NULL,
+	`from_name` text NOT NULL,
+	`from_email` text NOT NULL,
+	`to` text NOT NULL,
+	`cc` text NOT NULL,
+	`subject` text NOT NULL,
+	`body` text NOT NULL,
+	`received_at` text NOT NULL,
+	`has_attachments` integer NOT NULL,
+	`attachments` text NOT NULL,
+	`read` integer DEFAULT false NOT NULL,
+	`priority` text NOT NULL,
+	`category` text NOT NULL,
+	`sentiment` text NOT NULL,
+	`requires_response` integer NOT NULL,
+	`suggested_action` text NOT NULL,
+	`sla_minutes` integer,
+	`triage_source` text DEFAULT 'ground_truth' NOT NULL
+);

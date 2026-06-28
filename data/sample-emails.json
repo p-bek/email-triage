@@ -1,0 +1,536 @@
+{
+  "$schema": "./sample-emails.schema.json",
+  "generatedAt": "2026-06-27T08:00:00.000Z",
+  "description": "Synthetic email dataset for the email-triage portfolio project. The `expectedTriage` field is human-authored ground truth used to evaluate the automated triage engine. No real personal data is included.",
+  "mailbox": "support@northwind-saas.example",
+  "emails": [
+    {
+      "id": "em_0001",
+      "threadId": "th_1001",
+      "from": { "name": "Dana Whitlock", "email": "dana.whitlock@brightmoor-retail.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "URGENT: Checkout is down for all our stores",
+      "body": "Hi,\n\nOur entire checkout flow started returning 500 errors about 20 minutes ago. None of our 14 stores can process payments right now and we are losing sales every minute. We are on the Enterprise plan (account #NW-44821).\n\nPlease escalate this immediately and call me at the number in my signature.\n\nDana Whitlock\nVP Engineering, Brightmoor Retail",
+      "receivedAt": "2026-06-27T07:42:11.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "urgent",
+        "category": "support_incident",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "escalate_to_oncall",
+        "slaMinutes": 15
+      }
+    },
+    {
+      "id": "em_0002",
+      "threadId": "th_1002",
+      "from": { "name": "Marcus Pendleton", "email": "marcus@pendleton-consulting.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Question about the Team plan limits",
+      "body": "Hello,\n\nWe're evaluating Northwind for a 25-person team. Two quick questions before we commit:\n\n1. Does the Team plan include SSO, or is that Enterprise only?\n2. Is there an annual billing discount?\n\nThanks in advance!\nMarcus",
+      "receivedAt": "2026-06-27T07:55:03.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "sales_lead",
+        "sentiment": "positive",
+        "requiresResponse": true,
+        "suggestedAction": "route_to_sales",
+        "slaMinutes": 240
+      }
+    },
+    {
+      "id": "em_0003",
+      "threadId": "th_1003",
+      "from": { "name": "Billing", "email": "billing@northwind-saas.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Failed payment for account NW-39204",
+      "body": "Automated notice: The most recent invoice ($499.00) for account NW-39204 (Greenfield Labs) failed after 3 retry attempts. The card on file was declined (insufficient funds). The account will be downgraded in 5 days if not resolved.",
+      "receivedAt": "2026-06-27T06:30:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "billing",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "notify_customer_billing",
+        "slaMinutes": 480
+      }
+    },
+    {
+      "id": "em_0004",
+      "threadId": "th_1004",
+      "from": { "name": "Priya Raman", "email": "priya.raman@meridian-health.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": ["legal@meridian-health.example"],
+      "subject": "Request for signed BAA / data processing agreement",
+      "body": "Hi team,\n\nBefore we can move forward we need a signed Business Associate Agreement and your latest SOC 2 Type II report. Our compliance team flagged this as a blocker for go-live next month.\n\nCould you send these over or loop in the right person?\n\nBest,\nPriya Raman\nProcurement, Meridian Health",
+      "receivedAt": "2026-06-27T05:12:44.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "legal_compliance",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "route_to_legal",
+        "slaMinutes": 480
+      }
+    },
+    {
+      "id": "em_0005",
+      "threadId": "th_1005",
+      "from": { "name": "Account Security", "email": "no-reply@account-verify-secure.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Your account will be suspended - verify now",
+      "body": "Dear Customer,\n\nWe detected unusual activity. You must verify your identity within 24 hours or your account will be permanently suspended.\n\nClick here to verify: http://account-verify-secure.example/login?id=xR82\n\nFailure to act will result in loss of access.\n\nSecurity Team",
+      "receivedAt": "2026-06-27T04:01:09.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "spam_phishing",
+        "sentiment": "neutral",
+        "requiresResponse": false,
+        "suggestedAction": "quarantine",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0006",
+      "threadId": "th_1006",
+      "from": { "name": "DevTools Weekly", "email": "newsletter@devtools-weekly.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Issue #212: The state of edge runtimes in 2026",
+      "body": "This week: a deep dive into edge runtimes, 7 new open-source tools, and a job board update. Read online or unsubscribe at the bottom.",
+      "receivedAt": "2026-06-27T03:20:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "newsletter",
+        "sentiment": "neutral",
+        "requiresResponse": false,
+        "suggestedAction": "archive",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0007",
+      "threadId": "th_1007",
+      "from": { "name": "Tomás Herrera", "email": "tomas.herrera@northwind-saas.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Re: Onboarding deck for tomorrow's QBR",
+      "body": "Hey team, can someone confirm the final numbers for the Q2 churn slide before 5pm? I want to lock the deck tonight. Thanks!",
+      "receivedAt": "2026-06-27T08:05:31.000Z",
+      "hasAttachments": true,
+      "attachments": [{ "filename": "QBR_Q2_draft.pdf", "sizeBytes": 482133, "mimeType": "application/pdf" }],
+      "read": false,
+      "expectedTriage": {
+        "priority": "normal",
+        "category": "internal",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "reply_when_available",
+        "slaMinutes": 480
+      }
+    },
+    {
+      "id": "em_0008",
+      "threadId": "th_1008",
+      "from": { "name": "Helen Cho", "email": "helen.cho@aurora-logistics.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Feature request: bulk CSV export with custom fields",
+      "body": "Hi,\n\nWe'd love the ability to export reports as CSV with our custom fields included. Right now we copy data manually every week which takes about an hour. Not urgent, but it would save us a lot of time.\n\nThanks for considering!\nHelen",
+      "receivedAt": "2026-06-26T16:48:22.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": true,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "feature_request",
+        "sentiment": "positive",
+        "requiresResponse": true,
+        "suggestedAction": "log_to_product_board",
+        "slaMinutes": 2880
+      }
+    },
+    {
+      "id": "em_0009",
+      "threadId": "th_1009",
+      "from": { "name": "Reginald Atherton", "email": "r.atherton@quickwin-marketing.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Boost your SEO rankings - guaranteed page 1!!!",
+      "body": "Hi there,\n\nI came across your website and noticed it could rank MUCH higher. Our proven system guarantees page 1 Google results in 30 days. Reply YES to get a free audit. Limited spots available!\n\nReginald",
+      "receivedAt": "2026-06-26T14:10:55.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "spam_phishing",
+        "sentiment": "neutral",
+        "requiresResponse": false,
+        "suggestedAction": "archive",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0010",
+      "threadId": "th_1001",
+      "from": { "name": "Dana Whitlock", "email": "dana.whitlock@brightmoor-retail.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Re: URGENT: Checkout is down for all our stores",
+      "body": "Update from our side: it looks like it started right after we rotated our API keys this morning. Not sure if that's related. Still completely down.",
+      "receivedAt": "2026-06-27T07:51:40.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "urgent",
+        "category": "support_incident",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "escalate_to_oncall",
+        "slaMinutes": 15
+      }
+    },
+    {
+      "id": "em_0011",
+      "threadId": "th_1011",
+      "from": { "name": "Yusuf Demir", "email": "yusuf.demir@nordic-fintech.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Cannot log in after enabling 2FA",
+      "body": "Hello,\n\nI turned on two-factor authentication yesterday and now I'm locked out. The authenticator codes are being rejected as invalid. I've tried re-syncing my phone's clock. Can you help me regain access? My email is yusuf.demir@nordic-fintech.example.\n\nThanks,\nYusuf",
+      "receivedAt": "2026-06-27T07:30:18.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "support_account",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "verify_identity_and_reset_2fa",
+        "slaMinutes": 120
+      }
+    },
+    {
+      "id": "em_0012",
+      "threadId": "th_1012",
+      "from": { "name": "Grace Oduya", "email": "grace.oduya@summit-edu.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Thank you for the quick fix!",
+      "body": "Just wanted to say thanks - the dashboard loading issue from last week is completely resolved now. Your team was great to work with. Keep it up!\n\nGrace",
+      "receivedAt": "2026-06-26T11:02:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": true,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "feedback_praise",
+        "sentiment": "positive",
+        "requiresResponse": false,
+        "suggestedAction": "acknowledge_optional",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0013",
+      "threadId": "th_1013",
+      "from": { "name": "Out of Office", "email": "liang.wei@orbital-systems.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Automatic reply: Re: Your support ticket #88213",
+      "body": "I am currently out of the office until July 6th with limited access to email. For urgent matters please contact my colleague at help@orbital-systems.example. I will respond on my return.",
+      "receivedAt": "2026-06-26T09:15:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": true,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "auto_reply",
+        "sentiment": "neutral",
+        "requiresResponse": false,
+        "suggestedAction": "suppress",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0014",
+      "threadId": "th_1014",
+      "from": { "name": "Isabella Conti", "email": "isabella.conti@lakeside-media.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Refund request - charged twice this month",
+      "body": "Hi,\n\nI was charged $89 twice on June 24th for the same subscription (account NW-51277). Please refund the duplicate charge. I've attached both receipts.\n\nThanks,\nIsabella",
+      "receivedAt": "2026-06-27T06:58:12.000Z",
+      "hasAttachments": true,
+      "attachments": [
+        { "filename": "receipt-1.pdf", "sizeBytes": 88210, "mimeType": "application/pdf" },
+        { "filename": "receipt-2.pdf", "sizeBytes": 88420, "mimeType": "application/pdf" }
+      ],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "billing",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "process_refund_review",
+        "slaMinutes": 480
+      }
+    },
+    {
+      "id": "em_0015",
+      "threadId": "th_1015",
+      "from": { "name": "Noah Fitzgerald", "email": "noah@fitzgerald-ventures.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Partnership / integration opportunity",
+      "body": "Hello Northwind team,\n\nWe build a popular CRM and several of our mutual customers have asked for a native integration. Would your team be open to a 30-minute call to explore a partnership?\n\nBest regards,\nNoah Fitzgerald\nHead of Partnerships",
+      "receivedAt": "2026-06-26T13:40:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "normal",
+        "category": "partnership",
+        "sentiment": "positive",
+        "requiresResponse": true,
+        "suggestedAction": "route_to_bizdev",
+        "slaMinutes": 1440
+      }
+    },
+    {
+      "id": "em_0016",
+      "threadId": "th_1016",
+      "from": { "name": "Sophie Lindqvist", "email": "sophie.lindqvist@harborline.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "API returning 429 rate limit errors since this morning",
+      "body": "Hi,\n\nWe've started hitting 429 rate-limit errors on the /v2/reports endpoint since around 6am UTC, even though our usage hasn't changed. Did limits change? This is affecting our nightly sync.\n\nThanks,\nSophie",
+      "receivedAt": "2026-06-27T07:18:47.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "support_incident",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "investigate_rate_limits",
+        "slaMinutes": 120
+      }
+    },
+    {
+      "id": "em_0017",
+      "threadId": "th_1017",
+      "from": { "name": "LinkedIn", "email": "notifications@linkedin.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "You have 3 new connection requests",
+      "body": "Your network is growing. You have 3 new invitations waiting. View them now.",
+      "receivedAt": "2026-06-26T20:00:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": true,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "social_notification",
+        "sentiment": "neutral",
+        "requiresResponse": false,
+        "suggestedAction": "archive",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0018",
+      "threadId": "th_1018",
+      "from": { "name": "Daniel Okafor", "email": "daniel.okafor@vertex-industrial.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Contract renewal - want to discuss pricing before June 30",
+      "body": "Hi,\n\nOur annual contract (account NW-30022) renews on June 30. Before we sign, we'd like to discuss volume pricing as we're planning to add 40 more seats. Can we get a call on the calendar this week?\n\nRegards,\nDaniel Okafor",
+      "receivedAt": "2026-06-27T07:05:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "sales_renewal",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "route_to_account_manager",
+        "slaMinutes": 240
+      }
+    },
+    {
+      "id": "em_0019",
+      "threadId": "th_1019",
+      "from": { "name": "Amelia Brooks", "email": "amelia.brooks@cascade-design.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "How do I invite teammates?",
+      "body": "Hi, I just signed up and I can't figure out where to add my colleagues. Is there a help article? Thanks!",
+      "receivedAt": "2026-06-27T08:11:09.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "normal",
+        "category": "support_howto",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "send_help_article",
+        "slaMinutes": 480
+      }
+    },
+    {
+      "id": "em_0020",
+      "threadId": "th_1020",
+      "from": { "name": "Viktor Nilsson", "email": "viktor.nilsson@ironbridge-bank.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Possible data discrepancy in exported report",
+      "body": "Hello,\n\nThe totals in our exported monthly report don't match what we see in the dashboard - off by about 4%. This is for a board presentation so accuracy matters. Can someone investigate which figure is correct?\n\nThank you,\nViktor",
+      "receivedAt": "2026-06-27T06:44:30.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "support_data",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "investigate_data_integrity",
+        "slaMinutes": 240
+      }
+    },
+    {
+      "id": "em_0021",
+      "threadId": "th_1021",
+      "from": { "name": "Talent Team", "email": "careers@brightpath-recruiting.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Senior Backend Engineers available - exclusive candidates",
+      "body": "Hi,\n\nWe specialize in placing senior engineers and have several pre-vetted candidates ready to interview. Would you be open to a quick chat about your hiring needs?\n\nBest,\nThe BrightPath Talent Team",
+      "receivedAt": "2026-06-26T15:25:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "low",
+        "category": "cold_outreach",
+        "sentiment": "neutral",
+        "requiresResponse": false,
+        "suggestedAction": "archive",
+        "slaMinutes": null
+      }
+    },
+    {
+      "id": "em_0022",
+      "threadId": "th_1022",
+      "from": { "name": "Fatima Al-Mansoori", "email": "fatima@crescent-travel.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Data export before we cancel our account",
+      "body": "Hi,\n\nWe've decided to cancel our subscription at the end of the billing cycle. Before we go, we need a full export of our historical data. What's the process, and how long do you retain data after cancellation?\n\nRegards,\nFatima",
+      "receivedAt": "2026-06-27T05:50:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "high",
+        "category": "churn_risk",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "route_to_retention",
+        "slaMinutes": 240
+      }
+    },
+    {
+      "id": "em_0023",
+      "threadId": "th_1023",
+      "from": { "name": "Status Bot", "email": "alerts@northwind-status.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "[ALERT] Elevated error rate on api-eu-west-1",
+      "body": "Error rate on api-eu-west-1 exceeded 5% (current: 7.3%) for the last 5 minutes. Threshold: 5%. Runbook: https://status.northwind-saas.example/runbooks/error-rate",
+      "receivedAt": "2026-06-27T07:40:02.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "urgent",
+        "category": "system_alert",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "escalate_to_oncall",
+        "slaMinutes": 15
+      }
+    },
+    {
+      "id": "em_0024",
+      "threadId": "th_1024",
+      "from": { "name": "Oliver Bennett", "email": "oliver.bennett@maplewood-co.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "Invoice for May - need a copy for accounting",
+      "body": "Hi, our accounting team needs a PDF copy of the May invoice for account NW-22910. Could you resend it? Thanks.",
+      "receivedAt": "2026-06-26T10:30:00.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": true,
+      "expectedTriage": {
+        "priority": "normal",
+        "category": "billing",
+        "sentiment": "neutral",
+        "requiresResponse": true,
+        "suggestedAction": "resend_invoice",
+        "slaMinutes": 480
+      }
+    },
+    {
+      "id": "em_0025",
+      "threadId": "th_1025",
+      "from": { "name": "Chloe Martin", "email": "chloe.martin@riverstone-agency.example" },
+      "to": ["support@northwind-saas.example"],
+      "cc": [],
+      "subject": "This is the third time I've emailed - still no response!!",
+      "body": "I have now emailed THREE times about my broken integration and nobody has replied. This is completely unacceptable for a paid product. If I don't hear back today I'm cancelling and disputing the charge.\n\nChloe",
+      "receivedAt": "2026-06-27T08:20:55.000Z",
+      "hasAttachments": false,
+      "attachments": [],
+      "read": false,
+      "expectedTriage": {
+        "priority": "urgent",
+        "category": "escalation_complaint",
+        "sentiment": "negative",
+        "requiresResponse": true,
+        "suggestedAction": "escalate_to_support_lead",
+        "slaMinutes": 60
+      }
+    }
+  ]
+}
